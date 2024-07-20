@@ -1,14 +1,62 @@
-`Advanced Memory`
-Dificulty: ★☆☆☆☆
+***
+### **`Advanced Memory`**
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destrctible: No
+ *  Loot: No
+***
+### **`Core Basic`
+**
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destrctible: No
+ *  Loot: Yes
+***
+### **`Core Rare`
+**
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destrctible: No
+ *  Loot: Yes
+***
+### **`Core Elite`
+**
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destrctible: No
+ *  Loot: Yes
+***
+### **`Core Legendary`
+**
+ *  Dificulty: ★★☆☆☆
+ *  Crafteable: Yes
+ *  Destrctible: No
+ *  Loot: Yes
+***
+### **`AdvancedMemory Tier 1`
+**
+ *  Dificulty: ★★☆☆☆
+ *  Crafteable: Yes
+ *  Destrctible: No
+ *  Loot: Yes
+***
+### **`AdvancedMemory Tier 2`
+**
+ *  Dificulty: ★★★☆☆
+ *  Crafteable: Yes
+ *  Destrctible: No
+ *  Loot: Yes
+***
+### **`AdvancedMemory Tier 3`
+**
+ *  Dificulty: ★★★★☆
+ *  Crafteable: Yes
+ *  Destrctible: No
+ *  Loot: Yes
+***
 
-`Core Basic`
 
-`Core Rare`
 
-`Core Elite`
-`Core Legendary`
-`AdvancedMemory Tier 1`
-`AdvancedMemory Tier 2`
-`AdvancedMemory Tier 3`
+
 
 
