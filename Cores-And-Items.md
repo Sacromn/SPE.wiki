@@ -1,54 +1,70 @@
 ***
-### **`Advanced Memory`**
+### `Advanced Memory`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: No
+
+_Item can be created from a basic vanilla assembler_
 ***
-### **`Core Basic`
-**
+
+
+### `Core Basic`
+
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
 ***
-### **`Core Rare`
-**
+
+
+### `Core Rare`
+
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
 ***
-### **`Core Elite`
-**
+
+
+### `Core Elite`
+
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
 ***
-### **`Core Legendary`
-**
+
+
+### `Core Legendary`
+
  *  Dificulty: ★★☆☆☆
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
 ***
-### **`AdvancedMemory Tier 1`
-**
+
+
+### `AdvancedMemory Tier 1`
+
  *  Dificulty: ★★☆☆☆
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
 ***
-### **`AdvancedMemory Tier 2`
-**
+
+
+### `AdvancedMemory Tier 2`
+
  *  Dificulty: ★★★☆☆
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
 ***
+
+
 ### **`AdvancedMemory Tier 3`
-**
+
  *  Dificulty: ★★★★☆
  *  Crafteable: Yes
  *  Destrctible: No
