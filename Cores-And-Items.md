@@ -63,7 +63,7 @@ _Item can be created from a basic vanilla assembler_
 ***
 
 
-### **`AdvancedMemory Tier 3`
+### `AdvancedMemory Tier 3`
 
  *  Dificulty: ★★★★☆
  *  Crafteable: Yes
