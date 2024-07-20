@@ -15,6 +15,8 @@ _Item can be created from a basic vanilla assembler_
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
+
+This core can be created in the level 1 core assembler
 ***
 
 
@@ -24,6 +26,8 @@ _Item can be created from a basic vanilla assembler_
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
+
+This core can be created in the level 2 core assembler
 ***
 
 
@@ -33,6 +37,8 @@ _Item can be created from a basic vanilla assembler_
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
+
+This core can be created in the level 3 core assembler
 ***
 
 
