@@ -27,7 +27,7 @@ This core can be created in the level 1 core assembler, and can also be found in
  *  Destrctible: No
  *  Loot: Yes
 
-This core can be created in the level 1 core assembler, and can also be found in other ships or structures.
+This core can be created in the level 2 core assembler, and can also be found in other ships or structures.
 ***
 
 
@@ -38,7 +38,7 @@ This core can be created in the level 1 core assembler, and can also be found in
  *  Destrctible: No
  *  Loot: Yes
 
-This core can be created in the level 1 core assembler, and can also be found in other ships or structures.
+This core can be created in the level 3 core assembler, and can also be found in other ships or structures.
 ***
 
 
@@ -48,6 +48,8 @@ This core can be created in the level 1 core assembler, and can also be found in
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
+
+It could be found in basic advanced and combat ships between their containers and disassembling their weapons and other devices from the ships or by building it in a legendary assembler
 ***
 
 
@@ -57,6 +59,8 @@ This core can be created in the level 1 core assembler, and can also be found in
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
+
+It could be found in basic advanced and combat ships, it could be found in the PCU block of each ship and it could also be built in advanced assemblers.
 ***
 
 
@@ -66,6 +70,8 @@ This core can be created in the level 1 core assembler, and can also be found in
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
+
+It could be found in basic advanced and combat ships, it could be found in the PCU block of each ship and it could also be built in advanced assemblers.
 ***
 
 
@@ -75,6 +81,8 @@ This core can be created in the level 1 core assembler, and can also be found in
  *  Crafteable: Yes
  *  Destrctible: No
  *  Loot: Yes
+
+It could be found in basic advanced and combat ships, it could be found in the PCU block of each ship and it could also be built in advanced assemblers.
 ***
 
 
