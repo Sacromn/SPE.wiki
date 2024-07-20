@@ -16,7 +16,7 @@ _Item can be created from a basic vanilla assembler_
  *  Destrctible: No
  *  Loot: Yes
 
-This core can be created in the level 1 core assembler
+This core can be created in the level 1 core assembler, and can also be found in other ships or structures.
 ***
 
 
@@ -27,7 +27,7 @@ This core can be created in the level 1 core assembler
  *  Destrctible: No
  *  Loot: Yes
 
-This core can be created in the level 2 core assembler
+This core can be created in the level 1 core assembler, and can also be found in other ships or structures.
 ***
 
 
@@ -38,7 +38,7 @@ This core can be created in the level 2 core assembler
  *  Destrctible: No
  *  Loot: Yes
 
-This core can be created in the level 3 core assembler
+This core can be created in the level 1 core assembler, and can also be found in other ships or structures.
 ***
 
 
