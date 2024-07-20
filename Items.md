@@ -1,6 +1,10 @@
 `Advanced Memory`
+Dificulty: ★☆☆☆☆
+
 `Core Basic`
+
 `Core Rare`
+
 `Core Elite`
 `Core Legendary`
 `AdvancedMemory Tier 1`
