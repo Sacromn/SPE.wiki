@@ -1,4 +1,7 @@
-* AdvancedArmorGirder
+AdvancedArmorGirder
+
+***
+
 AdvancedBattery
 AdvancedCircuit
 AdvancedComponents
