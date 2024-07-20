@@ -1,119 +1,119 @@
-AdvancedArmorGirder
+Advanced Armor Girder
 
 ***
 
-AdvancedBattery
-
-
-***
-
-
-AdvancedCircuit
+Advanced Battery
 
 
 ***
 
 
-AdvancedComponents
+Advanced Circuit
 
 
 ***
 
 
-AdvancedDetector
+Advanced Components
 
 
 ***
 
 
-AdvancedDisplay
+Advanced Detector
 
 
 ***
 
 
-AdvancedGlass
+Advanced Display
 
 
 ***
 
 
-AdvancedGravityGenerator
+Advanced Glass
 
 
 ***
 
 
-AdvancedInteriorPlate
+Advanced Gravity Generator
 
 
 ***
 
 
-AdvancedLargeTube
+Advanced Interior Plate
 
 
 ***
 
 
-AdvancedMotor
+Advanced Large Tube
 
 
 ***
 
 
-AdvancedRadioCommunication
+Advanced Motor
 
 
 ***
 
 
-AdvancedReactor
+Advanced Radio Communication
 
 
 ***
 
 
-Recipe_AdvancedSolarCell
+Advanced Reactor
 
 
 ***
 
 
-Recipe_AdvancedSteelPlate
+Recipe_Advanced Solar Cell
 
 
 ***
 
 
-AdvancedSuperconductor
+Advanced Steel Plate
 
 
 ***
 
 
-AdvancedThrust
+Advanced Super Conductor
 
 
 ***
 
 
-BerylliumCircuit
+Advanced Thrust
 
 
 ***
 
 
-CitrineCircuit
+Beryllium Circuit
 
 
 ***
 
 
-EpidoteCircuit
+Citrine Circuit
 
 
 ***
 
 
-PDAAdvancedTechnology
+Epidote Circuit
+
+
+***
+
+
+PDA Advanced Technology
