@@ -3,6 +3,7 @@
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No 
+Material widely used in armor and some weapons
 ***
 
 ### `Andradita`
