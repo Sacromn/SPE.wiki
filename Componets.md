@@ -214,7 +214,7 @@
 
 
 ### `Beryllium Circuit`
-*  Dificulty: ★☆☆☆☆
+*  Dificulty: ★★☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
  *  Assembler Core: No
@@ -226,7 +226,7 @@
 
 
 ### `Citrine Circuit`
-*  Dificulty: ★☆☆☆☆
+*  Dificulty: ★★☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
  *  Assembler Core: No
@@ -238,7 +238,7 @@
 
 
 ### `Epidote Circuit`
-*  Dificulty: ★☆☆☆☆
+*  Dificulty: ★★☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
  *  Assembler Core: No
