@@ -125,10 +125,10 @@ It could be found in basic advanced and combat ships, it could be found in the P
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+ *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -139,10 +139,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+ *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -153,10 +153,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+  *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -167,10 +167,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+  *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -181,10 +181,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+  *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -195,10 +195,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+  *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -209,10 +209,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+  *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -223,10 +223,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+  *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -237,10 +237,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+ *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -251,10 +251,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+  *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -265,10 +265,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+ *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -279,10 +279,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+ *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -293,10 +293,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+ *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -307,10 +307,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+ *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -321,10 +321,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+  *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
@@ -335,10 +335,10 @@ _Core or capsule compression from 100 to 1_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Vanila: Yes
+  *  Assembler Vanila: No
  *  Assembler Core: No
- *  Assembler Advanced:Yes
- *  Assembler Elite:Yes
+ *  Assembler Advanced:No
+ *  Assembler Elite:No
  *  Assembler legendary: Yes
  *  Loot: No
 
