@@ -1,6 +1,9 @@
 ***
-`Advanced Armor Girder`
-
+### `Advanced Armor Girder`
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Loot: No
 ***
 
 `Advanced Battery`
