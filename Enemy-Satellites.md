@@ -8,7 +8,7 @@
  *  ★☆☆☆☆ Support
 
 
-_Item can be created from a basic vanilla assembler_
+_Level 1 search satellite with loot to advance in SPE with basic laser defenses and drone call support_
 ***
 
 ### `Search Satellite`
@@ -21,7 +21,7 @@ _Item can be created from a basic vanilla assembler_
  *  ★★☆☆☆ Support
 
 
-_Item can be created from a basic vanilla assembler_
+_Level 2 search satellite with loot to advance in SPE with basic laser defenses and drone call support_
 ***
 
 ### `Military Satellite`
@@ -34,5 +34,5 @@ _Item can be created from a basic vanilla assembler_
  *  ★★★☆☆ Support
 
 
-_Item can be created from a basic vanilla assembler_
+_Level 3 search satellite with loot to advance in SPE with basic laser defenses and drone call support_
 ***
