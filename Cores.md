@@ -135,7 +135,7 @@ It could be found in basic advanced and combat ships, it could be found in the P
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Beryllium`
+### `Core Quantum Beryllium`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -149,7 +149,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Citrine`
+### `Core Quantum Citrine`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -163,7 +163,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Cobalt`
+### `Core Quantum Cobalt`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -177,7 +177,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Epidote`
+### `Core Quantum Epidote`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -191,7 +191,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Gold`
+### `Core Quantum Gold`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -205,7 +205,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Iradita`
+### `Core Quantum Iradita`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -219,7 +219,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Iron`
+### `Core Quantum Iron`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -233,7 +233,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Magnesium`
+### `Core Quantum Magnesium`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -247,7 +247,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Magnetite`
+### `Core Quantum Magnetite`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -261,7 +261,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Nickel`
+### `Core Quantum Nickel`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -275,7 +275,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Platinum`
+### `Core Quantum Platinum`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -289,7 +289,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Silicon`
+### `Core Quantum Silicon`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -303,7 +303,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Stone`
+### `Core Quantum Stone`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -317,7 +317,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `Core Quantum_Tungsten`
+### `Core Quantum Tungsten`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
@@ -331,7 +331,7 @@ _Core or capsule compression from 100 to 1_
 _Core or capsule compression from 100 to 1_
 
 ***
-### `CoreQuantum_Uranium`
+### `CoreQuantum Uranium`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
