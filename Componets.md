@@ -62,58 +62,58 @@
 ***
 
 
-Advanced Radio Communication
+`Advanced Radio Communication`
 
 
 ***
 
 
-Advanced Reactor
+`Advanced Reactor`
 
 
 ***
 
 
-Recipe_Advanced Solar Cell
+`Advanced Solar Cell`
 
 
 ***
 
 
-Advanced Steel Plate
+`Advanced Steel Plate`
 
 
 ***
 
 
-Advanced Super Conductor
+`Advanced Super Conductor`
 
 
 ***
 
 
-Advanced Thrust
+`Advanced Thrust`
 
 
 ***
 
 
-Beryllium Circuit
+`Beryllium Circuit`
 
 
 ***
 
 
-Citrine Circuit
+`Citrine Circuit`
 
 
 ***
 
 
-Epidote Circuit
+`Epidote Circuit`
 
 
 ***
 
 
-PDA Advanced Technology
+`PDA Advanced Technology`
