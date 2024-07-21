@@ -1,62 +1,62 @@
-Advanced Armor Girder
+`Advanced Armor Girder`
 
 ***
 
-Advanced Battery
-
-
-***
-
-
-Advanced Circuit
+`Advanced Battery`
 
 
 ***
 
 
-Advanced Components
+`Advanced Circuit`
 
 
 ***
 
 
-Advanced Detector
+`Advanced Components`
 
 
 ***
 
 
-Advanced Display
+`Advanced Detector`
 
 
 ***
 
 
-Advanced Glass
+`Advanced Display`
 
 
 ***
 
 
-Advanced Gravity Generator
+`Advanced Glass`
 
 
 ***
 
 
-Advanced Interior Plate
+`Advanced Gravity Generator`
 
 
 ***
 
 
-Advanced Large Tube
+`Advanced Interior Plate`
 
 
 ***
 
 
-Advanced Motor
+`Advanced Large Tube`
+
+
+***
+
+
+`Advanced Motor`
 
 
 ***
