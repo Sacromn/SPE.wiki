@@ -3,121 +3,245 @@
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Loot: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
 ***
 
-`Advanced Battery`
-
-
-***
-
-
-`Advanced Circuit`
-
-
-***
-
-
-`Advanced Components`
-
+### `Advanced Battery`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
 
 ***
 
 
-`Advanced Detector`
-
-
-***
-
-
-`Advanced Display`
-
-
-***
-
-
-`Advanced Glass`
-
+### `Advanced Circuit`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
 
 ***
 
 
-`Advanced Gravity Generator`
-
-
-***
-
-
-`Advanced Interior Plate`
-
-
-***
-
-
-`Advanced Large Tube`
-
+### `Advanced Components`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
 
 ***
 
 
-`Advanced Motor`
-
-
-***
-
-
-`Advanced Radio Communication`
-
-
-***
-
-
-`Advanced Reactor`
-
+### `Advanced Detector`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
 
 ***
 
 
-`Advanced Solar Cell`
-
-
-***
-
-
-`Advanced Steel Plate`
-
-
-***
-
-
-`Advanced Super Conductor`
-
+### `Advanced Display`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
 
 ***
 
 
-`Advanced Thrust`
-
-
-***
-
-
-`Beryllium Circuit`
-
-
-***
-
-
-`Citrine Circuit`
-
+### `Advanced Glass`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
 
 ***
 
 
-`Epidote Circuit`
-
+### `Advanced Gravity Generator`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
 
 ***
 
 
-`PDA Advanced Technology`
+### `Advanced Interior Plate`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Advanced Large Tube`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Advanced Motor`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Advanced Radio Communication`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Advanced Reactor`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Advanced Solar Cell`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Advanced Steel Plate`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Advanced Super Conductor`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Advanced Thrust`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Beryllium Circuit`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Citrine Circuit`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Epidote Circuit`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `PDA Advanced Technology`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
