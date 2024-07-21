@@ -201,11 +201,23 @@
 ***
 
 
-### `Beryllium Circuit`
+### `PDA Advanced Technology`
 *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
  *  Assembler Core: Yes
+ *  Assembler Advanced:Yes
+ *  Assembler legendary: Yes
+ *  Loot: Yes
+
+***
+
+
+### `Beryllium Circuit`
+*  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No
+ *  Assembler Core: No
  *  Assembler Advanced:Yes
  *  Assembler legendary: Yes
  *  Loot: Yes
@@ -217,7 +229,7 @@
 *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Core: Yes
+ *  Assembler Core: No
  *  Assembler Advanced:Yes
  *  Assembler legendary: Yes
  *  Loot: Yes
@@ -229,7 +241,7 @@
 *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No
- *  Assembler Core: Yes
+ *  Assembler Core: No
  *  Assembler Advanced:Yes
  *  Assembler legendary: Yes
  *  Loot: Yes
@@ -237,11 +249,3 @@
 ***
 
 
-### `PDA Advanced Technology`
-*  Dificulty: ★☆☆☆☆
- *  Crafteable: Yes
- *  Destructible: No
- *  Assembler Core: Yes
- *  Assembler Advanced:Yes
- *  Assembler legendary: Yes
- *  Loot: Yes
