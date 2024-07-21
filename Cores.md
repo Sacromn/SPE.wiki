@@ -53,7 +53,7 @@ It could be found in basic advanced and combat ships between their containers an
 ***
 
 
-### `AdvancedMemory Tier 1`
+### `Advanced Memory Tier 1`
 
  *  Dificulty: ★★☆☆☆
  *  Crafteable: Yes
@@ -64,7 +64,7 @@ It could be found in basic advanced and combat ships, it could be found in the P
 ***
 
 
-### `AdvancedMemory Tier 2`
+### `Advanced Memory Tier 2`
 
  *  Dificulty: ★★★☆☆
  *  Crafteable: Yes
@@ -75,7 +75,7 @@ It could be found in basic advanced and combat ships, it could be found in the P
 ***
 
 
-### `AdvancedMemory Tier 3`
+### `Advanced Memory Tier 3`
 
  *  Dificulty: ★★★★☆
  *  Crafteable: Yes
