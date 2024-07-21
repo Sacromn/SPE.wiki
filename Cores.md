@@ -133,6 +133,7 @@ It could be found in basic advanced and combat ships, it could be found in the P
  *  Loot: No
 
 _Core or capsule compression from 100 to 1_
+
 ***
 ### `Core Quantum_Beryllium`
  *  Dificulty: ★☆☆☆☆
@@ -145,7 +146,9 @@ _Core or capsule compression from 100 to 1_
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Citrine`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -157,7 +160,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Cobalt`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -169,7 +174,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Epidote`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -181,7 +188,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Gold`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -193,7 +202,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Iradita`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -205,7 +216,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Iron`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -217,7 +230,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Magnesium`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -229,7 +244,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Magnetite`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -241,7 +258,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Nickel`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -253,7 +272,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Platinum`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -265,7 +286,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Silicon`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -277,7 +300,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Stone`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -289,7 +314,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `Core Quantum_Tungsten`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -301,7 +328,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 ### `CoreQuantum_Uranium`
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
@@ -313,7 +342,9 @@ _Core or capsule compression from 100 to 1_***
  *  Assembler legendary: Yes
  *  Loot: No
 
-_Core or capsule compression from 100 to 1_***
+_Core or capsule compression from 100 to 1_
+
+***
 
 
 
