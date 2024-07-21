@@ -247,5 +247,58 @@
  *  Loot: Yes
 
 ***
+### `Andradita Plate`
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No 
+ *  Loot: Yes
+
+***
+
+### `Beryllium Plate`
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No 
+ *  Loot: Yes
+
+***
+### `Citrine Plate`
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No 
+ *  Loot: Yes
+
+***
+
+### `Epidote Plate`
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No 
+ *  Loot: Yes
+
+***
+### `Iradita Plate`
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No 
+ *  Loot: Yes
+
+***
+
+### `Magnetite Gravity Generator`
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No 
+ *  Loot: Yes
+
+***
+
+### `Tungsten Plate`
+ *  Dificulty: ★☆☆☆☆
+ *  Crafteable: Yes
+ *  Destructible: No 
+ *  Loot: Yes
+
+***
 
 
