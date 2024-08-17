@@ -44,5 +44,5 @@
  *  Potentiation: unknown
  *  Effects: unknown
  *  Level Danger: Maxima
- *  _Info: Este tier es SOLO para administradores y fue creado para crear eventos y puedan crear eventos * para tu server o testeo del mod SPE solo se podra tener instalado el mod [Space Pirates Exile Admin](https://steamcommunity.com/sharedfiles/filedetails/?id=3294095782) *(ejemplo: crear tiendas, campos de batalla, carreras Etc y cualquier minijuego que desee crear )_
+ *  _Info: This Tier is only for administrators and was created to create events and can create events * For your server or testing of the Mod Spe you can only have the Mod [Space Pirates Exile Admin](https://steamcommunity.com/sharedfiles/filedetails/?id=3294095782) * (**Example: Create stores, battlefields, races etc. and any minigame you want to create**)_
 ***
