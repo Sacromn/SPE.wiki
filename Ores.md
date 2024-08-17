@@ -3,6 +3,7 @@
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No 
+   The raw material can be found in: only in space
 
 _Material widely used in armor and some weapons_
 ***
@@ -11,7 +12,7 @@ _Material widely used in armor and some weapons_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No 
-
+    The raw material can be found in: only in space
 _It is widely used in some Cores_
 ***
 
@@ -19,7 +20,7 @@ _It is widely used in some Cores_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No 
-
+    The raw material can be found in: only in space
 _It is used in advanced weapons Laser that is created by the Advanced assembler_
 ***
 
@@ -27,6 +28,7 @@ _It is used in advanced weapons Laser that is created by the Advanced assembler_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No 
+    The raw material can be found in: only in space
 _It is used in Kinetic and Mechanical weapons._
 ***
 
@@ -34,6 +36,7 @@ _It is used in Kinetic and Mechanical weapons._
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No 
+   The raw material can be found in: only in space
 _It is used in advanced weapons Laser that is created by the Advanced assembler_
 ***
 
@@ -41,5 +44,6 @@ _It is used in advanced weapons Laser that is created by the Advanced assembler_
  *  Dificulty: ★☆☆☆☆
  *  Crafteable: Yes
  *  Destructible: No 
+    The raw material can be found in: only in space
 It is used in thruster elements to provide electromagnetic and gravitational fields.
 ***
