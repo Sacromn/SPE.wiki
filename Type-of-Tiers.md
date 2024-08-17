@@ -37,3 +37,12 @@
  *  Level Danger: ★★★★★
  *  _Info: Add weapons with massive damage with stronger skills and legendary assembly to build memories and materials compression chores_
 ***
+### `Tier Type (Black)`
+ *  Development: unknown
+ *  Manufacturing: unknown
+ *  Defense: unknown
+ *  Potentiation: unknown
+ *  Effects: unknown
+ *  Level Danger: Maxima
+ *  _Info: Add weapons with massive damage with stronger skills and legendary assembly to build memories and materials compression chores_
+***
