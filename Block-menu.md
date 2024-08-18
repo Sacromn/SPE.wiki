@@ -321,6 +321,12 @@
 * Level:☆☆☆☆☆
 ***
 
+* ### **`Avanced Sensor`** (White)
+* Area:★★★★★
+* Armor:☆☆☆☆☆
+* Level:★☆☆☆☆
+***
+
 
 # SPE: Weapons
 
