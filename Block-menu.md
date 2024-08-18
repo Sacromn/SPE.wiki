@@ -71,36 +71,42 @@
 * ### **`Assembler`** (White)
 * Efficiency:★☆☆☆☆
 * Armor:☆☆☆☆☆
+* Power:★★☆☆☆
 * Level:★☆☆☆☆
 ***
 
 * ### **`Hydrogen Farm`** (White)
 * Efficiency:★☆☆☆☆
 * Armor:★☆☆☆☆
+* Power:★★☆☆☆
 * Level:★☆☆☆☆
 ***
 
 * ### **`Oxygen Hydrogen Generator`** (White)
 * Efficiency:★★☆☆☆
 * Armor:★☆☆☆☆
+* Power:★★☆☆☆
 * Level:★☆☆☆☆
 ***
 
 * ### **`Refinery`** (White)
 * Efficiency:★★☆☆☆
 * Armor:☆☆☆☆☆
+* Power:★★☆☆☆
 * Level:★☆☆☆☆
 ***
 
 * ### **`Stone Desintegrator`** (White)
 * Efficiency:★★★★☆
 * Armor:☆☆☆☆☆
+* Power:★☆☆☆☆
 * Level:★☆☆☆☆
 ***
 
 * ### **`Helio-3 Farm`** (Yellow)
 * Efficiency:★★★☆☆
 * Armor:★☆☆☆☆
+* Power:★★★☆☆
 * Level:★★★☆☆
 ***
 
@@ -127,60 +133,152 @@
 * ### **`Warfare Reactor`** (Blue)
 * Efficiency:★★★★★☆
 * Armor:★★★☆☆
+* Power:★★★★★
 * Level:★★★★☆
 ***
 
 * ### **`Coroleable Solar Panel `** (Blue)
 * Efficiency:★★★★★☆
 * Armor:★☆☆☆☆
+* Power:★★★☆☆
 * Level:★★★★☆
 ***
 * ### **`Tritio Generator`** (Blue)
 * Efficiency:★★☆☆☆
 * Armor:★☆☆☆☆
+* Power:★★★☆☆
 * Level:★★☆☆☆
 ***
 
 * ### **`Tritio Engine`** (Blue)
 * Efficiency:★★★☆☆
 * Armor:★☆☆☆☆
+* Power:★★★☆☆
 * Level:★★☆☆☆
 ***
 
 * ### **`Batery`** (White)
 * Efficiency:★★★☆☆
 * Armor:★☆☆☆☆
+* Power:★★★☆☆
 * Level:★☆☆☆☆
 ***
 
 * ### **`Batery Warfare`** (White)
 * Efficiency:★★★☆☆
 * Armor:★☆☆☆☆
+* Power:★★★☆☆
 * Level:★☆☆☆☆
 ***
 
 * ### **`Hydrogen Engine`** (White)
 * Efficiency:★★★☆☆
 * Armor:☆☆☆☆☆
+* Power:★★☆☆☆
 * Level:★☆☆☆☆
 ***
 * ### **`Reactor`** (White)
 * Efficiency:★★★☆☆
 * Armor:☆☆☆☆☆
+* Power:★★★☆☆
 * Level:★★☆☆☆
 ***
 
 * ### **`Solar Panel `** (White)
-* Efficiency:★★★☆☆☆
+* Efficiency:★★★☆☆
 * Armor:☆☆☆☆☆
+* Power:★★☆☆☆
 * Level:★☆☆☆☆
+***
+# SPE: Navigation
+
+* ### **`Giroscope `** (Blue)
+* Efficiency:★★★☆☆
+* Armor:★☆☆☆☆
+* Power:★★★☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Nyx Thruster `** (Blue)
+* Efficiency:★★★☆☆
+* Armor:★☆☆☆☆
+* Power:★★☆☆☆
+* Level:★★★☆☆
+***
+
+* ### **`Atmospheric Thruster`** (White)
+* Efficiency:★★★★☆
+* Armor:★☆☆☆☆
+* Power:★☆☆☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Scifi Atmospheric Thruster`** (White)
+* Efficiency:★☆☆☆☆
+* Armor:★☆☆☆☆
+* Power:★★★☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Pilot Seat`** (White)
+* Efficiency:★☆☆☆☆
+* Armor:★☆☆☆☆
+* Level:★★☆☆☆
+***
+* ### **`Gyroscope`** (White)
+* Efficiency:★☆☆☆☆
+* Armor:★☆☆☆☆
+* Power:★★☆☆☆
+* Level:★☆☆☆☆
+***
+
+* ### **`Industrial Hydrogen Thruster`** (White)
+* Efficiency:☆☆☆☆☆
+* Armor:★☆☆☆☆
+* Power:★★★★★
+* Level:★★☆☆☆
+***
+
+* ### **`Hydrogen Thruster`** (White)
+* Efficiency:★★★☆☆
+* Armor:★☆☆☆☆
+* Power:★★☆☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Warfare Ion Thruster`** (White)
+* Efficiency:★★☆☆☆
+* Armor:★★☆☆☆
+* Power:★★★☆☆
+* Level:★★★☆☆
+***
+
+* ### **`Ion Thruster`** (White)
+* Efficiency:★★★★☆
+* Armor:★☆☆☆☆
+* Power:★★☆☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Scifi Ion Thruster`** (White)
+* Efficiency:★★☆☆☆
+* Armor:★☆☆☆☆
+* Power:★★★☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Scifi Ion Thruster`** (Yellow)
+* Efficiency:★★★★☆
+* Armor:★★☆☆☆
+* Power:★★★★☆
+* Level:★★★★☆
 ***
 
 # SPE: Energy
 
 
 
-# SPE: Navigation
+
 
 
 
