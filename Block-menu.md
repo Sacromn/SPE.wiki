@@ -6,19 +6,13 @@
 * Level:★☆☆☆☆
 ***
 
-* ### **`Drill`** (Blue)
-* Area:★☆☆☆☆
-* Armor:★☆☆☆☆
-* Level:★☆☆☆☆
-***
-
 * ### **`Grinder`** (White)
 * Area:★☆☆☆☆
 * Armor:☆☆☆☆☆
 * Level:★☆☆☆☆
 ***
 
-* ### **`Grinder`** (Blue)
+* ### **`Drill`** (Blue)
 * Area:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
@@ -27,6 +21,12 @@
 * ### **`Welder`** (White)
 * Area:★☆☆☆☆
 * Armor:☆☆☆☆☆
+* Level:★☆☆☆☆
+***
+
+* ### **`Grinder`** (Blue)
+* Area:★☆☆☆☆
+* Armor:★☆☆☆☆
 * Level:★☆☆☆☆
 ***
 
@@ -55,12 +55,6 @@
 ***
 
 # SPE: Industry
-
-* ### **`MultiUpgrade`** (Blue)
-* Efficiency:★★★☆☆
-* Armor:★☆☆☆☆
-* Level:★★☆☆☆
-***
 
 * ### **`Conveyor`** (White)
 * Efficiency:☆☆☆☆☆
@@ -103,6 +97,12 @@
 * Level:★☆☆☆☆
 ***
 
+* ### **`MultiUpgrade`** (Blue)
+* Efficiency:★★★☆☆
+* Armor:★☆☆☆☆
+* Level:★★☆☆☆
+***
+
 * ### **`Helio-3 Farm`** (Yellow)
 * Efficiency:★★★☆☆
 * Armor:★☆☆☆☆
@@ -129,34 +129,14 @@
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
 ***
+
+
+
+
+
+
+
 # SPE: Energy
-
-* ### **`Warfare Reactor`** (Blue)
-* Efficiency:★★★★★☆
-* Armor:★★★☆☆
-* Power:★★★★★
-* Level:★★★★☆
-***
-
-* ### **`Coroleable Solar Panel `** (Blue)
-* Efficiency:★★★★★☆
-* Armor:★☆☆☆☆
-* Power:★★★☆☆
-* Level:★★★★☆
-***
-* ### **`Tritio Generator`** (Blue)
-* Efficiency:★★☆☆☆
-* Armor:★☆☆☆☆
-* Power:★★★☆☆
-* Level:★★☆☆☆
-***
-
-* ### **`Tritio Engine`** (Blue)
-* Efficiency:★★★☆☆
-* Armor:★☆☆☆☆
-* Power:★★★☆☆
-* Level:★★☆☆☆
-***
 
 * ### **`Batery`** (White)
 * Efficiency:★★★☆☆
@@ -191,21 +171,46 @@
 * Power:★★☆☆☆
 * Level:★☆☆☆☆
 ***
-# SPE: Navigation
 
-* ### **`Giroscope `** (Blue)
+* ### **`Warfare Reactor`** (Blue)
+* Efficiency:★★★★★☆
+* Armor:★★★☆☆
+* Power:★★★★★
+* Level:★★★★☆
+***
+
+* ### **`Coroleable Solar Panel `** (Blue)
+* Efficiency:★★★★★☆
+* Armor:★☆☆☆☆
+* Power:★★★☆☆
+* Level:★★★★☆
+***
+* ### **`Tritio Generator`** (Blue)
+* Efficiency:★★☆☆☆
+* Armor:★☆☆☆☆
+* Power:★★★☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Tritio Engine`** (Blue)
 * Efficiency:★★★☆☆
 * Armor:★☆☆☆☆
 * Power:★★★☆☆
 * Level:★★☆☆☆
 ***
 
-* ### **`Nyx Thruster `** (Blue)
-* Efficiency:★★★☆☆
-* Armor:★☆☆☆☆
-* Power:★★☆☆☆
-* Level:★★★☆☆
-***
+
+
+
+
+
+
+
+
+
+
+
+# SPE: Navigation
 
 * ### **`Atmospheric Thruster`** (White)
 * Efficiency:★★★★☆
@@ -268,6 +273,20 @@
 * Level:★★☆☆☆
 ***
 
+* ### **`Giroscope `** (Blue)
+* Efficiency:★★★☆☆
+* Armor:★☆☆☆☆
+* Power:★★★☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Nyx Thruster `** (Blue)
+* Efficiency:★★★☆☆
+* Armor:★☆☆☆☆
+* Power:★★☆☆☆
+* Level:★★★☆☆
+***
+
 * ### **`Scifi Ion Thruster`** (Yellow)
 * Efficiency:★★★★☆
 * Armor:★★☆☆☆
@@ -277,33 +296,12 @@
 
 # SPE: Engineers
 
-* ### **`Basic Processing`** (Blue)
-* Level:★★☆☆☆
-***
-
 * ### **`Assembler Core`** (White)
 * Efficiency:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:☆☆☆☆☆
 ***
 
-* ### **`Avanced Assembler Indutrial`** (Blue)
-* Efficiency:★★☆☆☆
-* Armor:★☆☆☆☆
-* Level:★★☆☆☆
-***
-
-* ### **`Elite Assembler Indutrial`** (Yellow)
-* Efficiency:★★★☆☆
-* Armor:★☆☆☆☆
-* Level:★★★☆☆
-***
-
-* ### **`Legendary Compresor Assembler `** (Red)
-* Efficiency:★★★★★
-* Armor:★☆☆☆☆
-* Level:★★★★★
-***
 * ### **`Antenna `** (White)
 * Efficiency:★★★★★
 * Armor:★☆☆☆☆
@@ -339,24 +337,86 @@
 * Level:★★★☆☆
 ***
 
-# SPE: Weapons
+* ### **`Basic Processing`** (Blue)
+* Level:★★☆☆☆
+***
 
-* ### **`Pulse Tractor Beam Tamarin`** (Blue)
-* Damage:☆☆☆☆☆
-* Offensive:★★☆☆☆
-* Area:★★☆☆☆
-* Skills:★★★★★
+* ### **`Avanced Assembler Indutrial`** (Blue)
+* Efficiency:★★☆☆☆
+* Armor:★☆☆☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Elite Assembler Indutrial`** (Yellow)
+* Efficiency:★★★☆☆
 * Armor:★☆☆☆☆
 * Level:★★★☆☆
 ***
 
-* ### **`Laser Alghoul E.M.P.S`** (Yellow)
-* Damage:☆☆☆☆☆
-* Offensive:★★★★☆
-* Area:★★☆☆☆
-* Skills:★★★★★
+* ### **`Legendary Compresor Assembler `** (Red)
+* Efficiency:★★★★★
 * Armor:★☆☆☆☆
-* Level:★★★★☆
+* Level:★★★★★
+***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# SPE: Weapons
+
+* ### **`Precise Artillery Turret`** (White)
+* Damage:★★☆☆☆
+* Offensive:★★☆☆☆
+* Area:★★★☆☆
+* Skills:★☆☆☆☆
+* Armor:★☆☆☆☆
+* Level:★★☆☆☆
+***
+
+* ### **`Assault Turret`** (White)
+* Damage:★☆☆☆☆
+* Offensive:★★☆☆☆
+* Area:★★★☆☆
+* Skills:☆☆☆☆☆
+* Armor:★☆☆☆☆
+* Level:★☆☆☆☆
+***
+
+* ### **`Armored Decoy`** (White)
+* Damage:☆☆☆☆☆
+* Defensive:★★★☆☆
+* Skills:★★★★☆
+* Armor:★☆☆☆☆
+* Level:★☆☆☆☆
+***
+
+* ### **`Gatling Turret`** (White)
+* Damage:★☆☆☆☆
+* Defensive:★★★☆☆
+* Area:★★★☆☆
+* Skills:★☆☆☆☆
+* Armor:★☆☆☆☆
+* Level:★☆☆☆☆
+***
+
+* ### **`Interior Laser Turrets `** (White)
+* Damage:★☆☆☆☆
+* Defensive:★★☆☆☆
+* Area:★★☆☆☆
+* Skills:★★★☆☆
+* Armor:★☆☆☆☆
+* Level:★☆☆☆☆
 ***
 
 * ### **`Precise Artillery `** (White)
@@ -366,6 +426,15 @@
 * Skills:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
+***
+
+* ### **`Pulse Tractor Beam Tamarin`** (Blue)
+* Damage:☆☆☆☆☆
+* Offensive:★★☆☆☆
+* Area:★★☆☆☆
+* Skills:★★★★★
+* Armor:★☆☆☆☆
+* Level:★★★☆☆
 ***
 
 * ### **`Artillery Charger`** (Blue)
@@ -413,56 +482,13 @@
 * Level:★★★☆☆
 ***
 
-* ### **`RailGun`** (Red)
-* Damage:★★★★★
-* Offensive:★★★☆☆
-* Area:★★★★☆
-* Skills:★☆☆☆☆
-* Armor:★☆☆☆☆
-* Level:★★★★★
-***
-* ### **`Precise Artillery Turret`** (White)
-* Damage:★★☆☆☆
-* Offensive:★★☆☆☆
-* Area:★★★☆☆
-* Skills:★☆☆☆☆
-* Armor:★☆☆☆☆
-* Level:★★☆☆☆
-***
-
-* ### **`Assault Turret`** (White)
-* Damage:★☆☆☆☆
-* Offensive:★★☆☆☆
-* Area:★★★☆☆
-* Skills:☆☆☆☆☆
-* Armor:★☆☆☆☆
-* Level:★☆☆☆☆
-***
-
-* ### **`Armored Decoy`** (White)
+* ### **`Laser Alghoul E.M.P.S`** (Yellow)
 * Damage:☆☆☆☆☆
-* Defensive:★★★☆☆
-* Skills:★★★★☆
-* Armor:★☆☆☆☆
-* Level:★☆☆☆☆
-***
-
-* ### **`Gatling Turret`** (White)
-* Damage:★☆☆☆☆
-* Defensive:★★★☆☆
-* Area:★★★☆☆
-* Skills:★☆☆☆☆
-* Armor:★☆☆☆☆
-* Level:★☆☆☆☆
-***
-
-* ### **`Interior Laser Turrets `** (White)
-* Damage:★☆☆☆☆
-* Defensive:★★☆☆☆
+* Offensive:★★★★☆
 * Area:★★☆☆☆
-* Skills:★★★☆☆
+* Skills:★★★★★
 * Armor:★☆☆☆☆
-* Level:★☆☆☆☆
+* Level:★★★★☆
 ***
 
 * ### **`Leviathan Artillery Turret`** (Yellow)
@@ -498,4 +524,13 @@
 * Skills:★★☆☆☆
 * Armor:★☆☆☆☆
 * Level:★★★★☆
+***
+
+* ### **`RailGun`** (Red)
+* Damage:★★★★★
+* Offensive:★★★☆☆
+* Area:★★★★☆
+* Skills:★☆☆☆☆
+* Armor:★☆☆☆☆
+* Level:★★★★★
 ***
