@@ -1,43 +1,48 @@
-SPE: Tools
-Area:
-Armor:
-Range:
+## SPE: Tools
+* **`Drill`** (White)
+* Area:★☆☆☆☆
+* Armor:☆☆☆☆☆
+* Range:★☆☆☆☆
 
+* **`Drill`** (Blue)
+* Area:★☆☆☆☆
+* Armor:☆☆☆☆☆
+* Range:★☆☆☆☆
 
-SPE: Industry
-
-
-
-SPE: Storage
-
-
-
-SPE: Energy
+## SPE: Industry
 
 
 
-SPE: Navigation
+## SPE: Storage
 
 
 
-SPE: Engineers
+## SPE: Energy
 
 
 
-SPE: Engineers
+## SPE: Navigation
 
 
 
-SPE: Weapons
+## SPE: Engineers
 
 
 
-SPE: 
+## SPE: Engineers
 
 
 
-SPE: 
+## SPE: Weapons
 
 
 
-SPE: 
+## SPE: 
+
+
+
+## SPE: 
+
+
+
+## SPE: 
