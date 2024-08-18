@@ -17,6 +17,7 @@
  *  Potentiation: ★★☆☆☆
  *  Effects: ★☆☆☆☆
  *  Level Danger: ★★☆☆☆
+
  *  _Info: Basic effects of effects are added as more speed performance etc, and weapons are more effective for combat by adding multidisparo and other options
 ***
 ### `Tier Type (Yellow)`
@@ -26,6 +27,7 @@
  *  Potentiation: ★★★★☆
  *  Effects: ★★★☆☆
  *  Level Danger: ★★★★☆
+
  *  _Info: Improves certain blocks and weapons with more dramatic and effective effects such as giad weapons, laser, missiles and other variators_
 ***
 ### `Tier Type (Red)`
@@ -44,5 +46,6 @@
  *  Potentiation: unknown
  *  Effects: unknown
  *  Level Danger: Maxima
+
  *  _Info: This Tier is only for administrators and was created to create events and can create events * For your server or testing of the Mod Spe you can only have the Mod [Space Pirates Exile Admin](https://steamcommunity.com/sharedfiles/filedetails/?id=3294095782) * (**Example: Create stores, battlefields, races etc. and any minigame you want to create**)_
 ***
