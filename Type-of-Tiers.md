@@ -18,7 +18,7 @@
  *  Effects: ★☆☆☆☆
  *  Level Danger: ★★☆☆☆
 
- *  _Info: Basic effects of effects are added as more speed performance etc, and weapons are more effective for combat by adding multidisparo and other options
+ *  Info: Basic effects of effects are added as more speed performance etc, and weapons are more effective for combat by adding multidisparo and other options
 ***
 ### `Tier Type (Yellow)`
  *  Development: ★★★★☆
