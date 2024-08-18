@@ -344,6 +344,7 @@
 * ### **`Pulse Tractor Beam Tamarin`** (Blue)
 * Damage:☆☆☆☆☆
 * Offensive:★★☆☆☆
+* Area:★★☆☆☆
 * Skills:★★★★★
 * Armor:★☆☆☆☆
 * Level:★★★☆☆
@@ -352,6 +353,7 @@
 * ### **`Laser Alghoul E.M.P.S`** (Yellow)
 * Damage:☆☆☆☆☆
 * Offensive:★★★★☆
+* Area:★★☆☆☆
 * Skills:★★★★★
 * Armor:★☆☆☆☆
 * Level:★★★★☆
@@ -360,6 +362,7 @@
 * ### **`Precise Artillery `** (White)
 * Damage:★☆☆☆☆
 * Offensive:★☆☆☆☆
+* Area:★★★☆☆
 * Skills:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
@@ -368,6 +371,7 @@
 * ### **`Artillery Charger`** (Blue)
 * Damage:★★☆☆☆
 * Offensive:★☆☆☆☆
+* Area:★★★☆☆
 * Skills:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
@@ -376,6 +380,7 @@
 * ### **`Avanced Loader Assault Turret`** (Blue)
 * Damage:★★☆☆☆
 * Offensive:★★☆☆☆
+* Area:★★★☆☆
 * Skills:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
@@ -384,6 +389,7 @@
 * ### **`Laser Gatling Turret`** (Blue)
 * Damage:★★☆☆☆
 * Offensive:★★★☆☆
+* Area:★★★☆☆
 * Skills:★★☆☆☆
 * Armor:★☆☆☆☆
 * Level:★★☆☆☆
@@ -392,6 +398,7 @@
 * ### **`Zarkos Plasma Launcher`** (Blue)
 * Damage:★★★☆☆
 * Offensive:★★☆☆☆
+* Area:★★★★☆
 * Skills:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★★★☆☆
@@ -400,6 +407,7 @@
 * ### **`Sphinx Misile Launcher`** (Blue)
 * Damage:★★☆☆☆
 * Offensive:★★★☆☆
+* Area:★★★☆☆
 * Skills:★★☆☆☆
 * Armor:★☆☆☆☆
 * Level:★★★☆☆
@@ -408,6 +416,7 @@
 * ### **`RailGun`** (Red)
 * Damage:★★★★★
 * Offensive:★★★☆☆
+* Area:★★★★☆
 * Skills:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★★★★★
@@ -415,6 +424,7 @@
 * ### **`Precise Artillery Turret`** (White)
 * Damage:★★☆☆☆
 * Offensive:★★☆☆☆
+* Area:★★★☆☆
 * Skills:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★★☆☆☆
@@ -423,6 +433,7 @@
 * ### **`Assault Turret`** (White)
 * Damage:★☆☆☆☆
 * Offensive:★★☆☆☆
+* Area:★★★☆☆
 * Skills:☆☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
@@ -439,6 +450,7 @@
 * ### **`Gatling Turret`** (White)
 * Damage:★☆☆☆☆
 * Defensive:★★★☆☆
+* Area:★★★☆☆
 * Skills:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
@@ -447,6 +459,7 @@
 * ### **`Interior Laser Turrets `** (White)
 * Damage:★☆☆☆☆
 * Defensive:★★☆☆☆
+* Area:★★☆☆☆
 * Skills:★★★☆☆
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
@@ -455,6 +468,7 @@
 * ### **`Leviathan Artillery Turret`** (Yellow)
 * Damage:★★★☆☆
 * Offensive:★★★☆☆
+* Area:★★★☆☆
 * Skills:★★★☆☆
 * Armor:★☆☆☆☆
 * Level:★★★★☆
@@ -463,6 +477,7 @@
 * ### **`BombaBee Pumb Bay`** (Yellow)
 * Damage:★★★★☆
 * Offensive:★★★☆☆
+* Area:★★★★★
 * Skills:★★★★★
 * Armor:★☆☆☆☆
 * Level:★★★★☆
@@ -471,6 +486,7 @@
 * ### **`Stygian Misile Launcher`** (Yellow)
 * Damage:★★★☆☆
 * Offensive:★★★★☆
+* Area:★★★★☆
 * Skills:★★★★☆
 * Armor:★☆☆☆☆
 * Level:★★★★☆
@@ -478,6 +494,7 @@
 * ### **`Misile Turret`** (Yellow)
 * Damage:★★★★☆
 * Offensive:★★★★☆
+* Area:★★★☆☆
 * Skills:★★☆☆☆
 * Armor:★☆☆☆☆
 * Level:★★★★☆
