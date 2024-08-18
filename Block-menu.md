@@ -129,6 +129,7 @@
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
 ***
+# SPE: Energy
 
 * ### **`Warfare Reactor`** (Blue)
 * Efficiency:★★★★★☆
