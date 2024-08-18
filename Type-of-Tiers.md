@@ -1,4 +1,4 @@
-### `Tier Type (White)`Level [1]
+### `Tier Type (White)` Level [1]
  *  Crafteable: Yes
  *  Development: ★☆☆☆☆
  *  Manufacturing: ★☆☆☆☆
@@ -9,7 +9,7 @@
 
  *  Info: Type of basic technology that improves some existing blocks of Vanila_
 ***
-### `Tier Type (Blue)` 
+### `Tier Type (Blue)` Level [2]
  *  Crafteable: Yes
  *  Development: ★★☆☆☆
  *  Manufacturing: ★★☆☆☆
@@ -20,7 +20,7 @@
 
  *  Info: Basic effects of effects are added as more speed performance etc, and weapons are more effective for combat by adding multidisparo and other options
 ***
-### `Tier Type (Yellow)`
+### `Tier Type (Yellow)`  Level [3]
  *  Development: ★★★★☆
  *  Manufacturing: ★★★☆☆
  *  Defense: ★★★☆☆
@@ -30,7 +30,7 @@
 
  *  Info: Improves certain blocks and weapons with more dramatic and effective effects such as giad weapons, laser, missiles and other variators_
 ***
-### `Tier Type (Red)`
+### `Tier Type (Red)`  Level [4]
  *  Development: ★★★★★
  *  Manufacturing: ★★★★★
  *  Defense: ★★★★★
@@ -39,7 +39,7 @@
  *  Level Danger: ★★★★★
  *  Info: Add weapons with massive damage with stronger skills and legendary assembly to build memories and materials compression chores_
 ***
-### `Tier Type (Black)`
+### `Tier Type (Black)` Admin
  *  Development: unknown
  *  Manufacturing: unknown
  *  Defense: unknown
