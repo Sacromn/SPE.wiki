@@ -275,20 +275,51 @@
 * Level:★★★★☆
 ***
 
-# SPE: Energy
-
-
-
-
-
-
-
 # SPE: Engineers
 
+* ### **`Basic Processing`** (Blue)
+* Level:★★☆☆☆
+***
 
+* ### **`Assembler Core`** (White)
+* Efficiency:★☆☆☆☆
+* Armor:★☆☆☆☆
+* Level:☆☆☆☆☆
+***
 
-# SPE: Engineers
+* ### **`Avanced Assembler Indutrial`** (Blue)
+* Efficiency:★★☆☆☆
+* Armor:★☆☆☆☆
+* Level:★★☆☆☆
+***
 
+* ### **`Elite Assembler Indutrial`** (Yellow)
+* Efficiency:★★★☆☆
+* Armor:★☆☆☆☆
+* Level:★★★☆☆
+***
+
+* ### **`Legendary Compresor Assembler `** (Red)
+* Efficiency:★★★★★
+* Armor:★☆☆☆☆
+* Level:★★★★★
+***
+* ### **`Antenna `** (White)
+* Efficiency:★★★★★
+* Armor:★☆☆☆☆
+* Level:★☆☆☆☆
+***
+
+* ### **`Jump Drive`** (White)
+* Efficiency:★★★☆☆
+* Armor:★☆☆☆☆
+* Level:★★☆☆☆
+***
+* ### **`Searchlight`** (White)
+* Efficiency:★★★★☆
+* Armor:★☆☆☆☆
+* Level:☆☆☆☆☆
+***
 
 
 # SPE: Weapons
