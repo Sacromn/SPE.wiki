@@ -12,12 +12,6 @@
 * Level:★☆☆☆☆
 ***
 
-* ### **`Drill`** (Blue)
-* Area:★☆☆☆☆
-* Armor:★☆☆☆☆
-* Level:★☆☆☆☆
-***
-
 * ### **`Welder`** (White)
 * Area:★☆☆☆☆
 * Armor:☆☆☆☆☆
@@ -31,6 +25,11 @@
 ***
 
 * ### **`Welder`** (Blue)
+* Area:★☆☆☆☆
+* Armor:★☆☆☆☆
+* Level:★☆☆☆☆
+***
+* ### **`Drill`** (Blue)
 * Area:★☆☆☆☆
 * Armor:★☆☆☆☆
 * Level:★☆☆☆☆
