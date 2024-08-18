@@ -4,43 +4,51 @@
 * **`Drill`** (White)
 * Area:★☆☆☆☆
 * Armor:☆☆☆☆☆
-* Range:★☆☆☆☆
+* Level:★☆☆☆☆
 ***
 
 * **`Drill`** (Blue)
 * Area:★☆☆☆☆
 * Armor:★☆☆☆☆
-* Range:★☆☆☆☆
+* Level:★☆☆☆☆
 ***
 * **`Grinder`** (White)
 * Area:★☆☆☆☆
 * Armor:☆☆☆☆☆
-* Range:★☆☆☆☆
+* Level:★☆☆☆☆
 ***
 
 * **`Grinder`** (Blue)
 * Area:★☆☆☆☆
 * Armor:★☆☆☆☆
-* Range:★☆☆☆☆
+* Level:★☆☆☆☆
 ***
 * **`Welder`** (White)
 * Area:★☆☆☆☆
 * Armor:☆☆☆☆☆
-* Range:★☆☆☆☆
+* Level:★☆☆☆☆
 ***
 
 * **`Welder`** (Blue)
 * Area:★☆☆☆☆
 * Armor:★☆☆☆☆
-* Range:★☆☆☆☆
+* Level:★☆☆☆☆
 ***
-
-
-
-
-
-
-
+* **`Landing Gear`** (Blue)
+* Area:☆☆☆☆☆
+* Armor:★☆☆☆☆
+* Level:☆☆☆☆☆
+***
+* **`Merge Block`** (Blue)
+* Area:☆☆☆☆☆
+* Armor:★☆☆☆☆
+* Level:☆☆☆☆☆
+***
+* **`Ore Detector`** (Blue)
+* Area:★★★☆☆
+* Armor:★☆☆☆☆
+* Level:★★☆☆☆
+***
 ## SPE: Industry
 
 
