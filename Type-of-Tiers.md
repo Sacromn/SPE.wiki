@@ -1,4 +1,4 @@
-### `Tier Type (White)`
+### `Tier Type (White)`Level [1]
  *  Crafteable: Yes
  *  Development: ★☆☆☆☆
  *  Manufacturing: ★☆☆☆☆
