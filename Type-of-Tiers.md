@@ -4,7 +4,7 @@
  *  Manufacturing: ★☆☆☆☆
  *  Defense: ★☆☆☆☆
  *  Potentiation: ★★☆☆☆
- *  Effects: ☆☆☆☆☆
+ *  Effects: ★☆☆☆☆
  *  Level Danger: ★☆☆☆☆
 
  *  Info: Type of basic technology that improves some existing blocks of Vanila_
