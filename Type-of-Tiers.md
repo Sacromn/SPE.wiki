@@ -20,7 +20,20 @@
 
  *  Info: Basic effects of effects are added as more speed performance etc, and weapons are more effective for combat by adding multidisparo and other options
 ***
-### `Tier Type (Yellow)`  LV [3]
+
+### `Tier Type (Green)` LV [3]
+ *  Crafteable: Yes
+ *  Development: ★★☆☆☆
+ *  Manufacturing: ★★☆☆☆
+ *  Defense: ★★☆☆☆
+ *  Potentiation: ★★★☆☆
+ *  Effects: ★★★★☆
+ *  Level Danger: ★★☆☆☆
+
+ *  Info: Special category blocks for very specific functions
+***
+
+### `Tier Type (Yellow)`  LV [4]
  *  Development: ★★★★☆
  *  Manufacturing: ★★★☆☆
  *  Defense: ★★★☆☆
