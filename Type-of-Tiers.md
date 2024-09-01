@@ -43,7 +43,7 @@
 
  *  Info: Improves certain blocks and weapons with more dramatic and effective effects such as giad weapons, laser, missiles and other variators_
 ***
-### `Tier Type (Red)`  LV [4]
+### `Tier Type (Red)`  LV [5]
  *  Development: ★★★★★
  *  Manufacturing: ★★★★★
  *  Defense: ★★★★★
@@ -52,6 +52,18 @@
  *  Level Danger: ★★★★★
  *  Info: Add weapons with massive damage with stronger skills and legendary assembly to build memories and materials compression chores_
 ***
+
+### `Tier Type (Purple)`  LV [6]
+ *  Development: ★★★★★
+ *  Manufacturing: ★★★★★
+ *  Defense: ★★★★★
+ *  Potentiation: ★★★★★
+ *  Effects: ★★★★★
+ *  Level Danger: ★★★★★
+ *  Info: Supreme class blocks with highly enhanced features
+***
+
+
 ### `Tier Type (Black)` LV [Admin]
  *  Development: unknown
  *  Manufacturing: unknown
