@@ -7,7 +7,7 @@
  *  Effects: ★☆☆☆☆
  *  Level Danger: ★☆☆☆☆
 
- *  Info: Type of basic technology that improves some existing blocks of Vanila_
+ *  Info: Type of basic technology that improves some existing blocks of Vanila
 ***
 ### `Tier Type (Blue)` LV [2]
  *  Crafteable: Yes
@@ -41,7 +41,7 @@
  *  Effects: ★★★☆☆
  *  Level Danger: ★★★★☆
 
- *  Info: Improves certain blocks and weapons with more dramatic and effective effects such as giad weapons, laser, missiles and other variators_
+ *  Info: Improves certain blocks and weapons with more dramatic and effective effects such as giad weapons, laser, missiles and other variators
 ***
 ### `Tier Type (Red)`  LV [5]
  *  Development: ★★★★★
@@ -50,7 +50,7 @@
  *  Potentiation: ★★★★★
  *  Effects: ★★★★☆
  *  Level Danger: ★★★★★
- *  Info: Add weapons with massive damage with stronger skills and legendary assembly to build memories and materials compression chores_
+ *  Info: Add weapons with massive damage with stronger skills and legendary assembly to build memories and materials compression chores
 ***
 
 ### `Tier Type (Purple)`  LV [6]
@@ -72,5 +72,5 @@
  *  Effects: unknown
  *  Level Danger: Maxima
 
- *  Info: This Tier is only for administrators and was created to create events and can create events * For your server or testing of the Mod Spe you can only have the Mod [Space Pirates Exile Admin](https://steamcommunity.com/sharedfiles/filedetails/?id=3294095782) * (**Example: Create stores, battlefields, races etc. and any minigame you want to create**)_
+ *  Info: This Tier is only for administrators and was created to create events and can create events * For your server or testing of the Mod Spe you can only have the Mod [Space Pirates Exile Admin](https://steamcommunity.com/sharedfiles/filedetails/?id=3294095782) * (**Example: Create stores, battlefields, races etc. and any minigame you want to create**)
 ***
